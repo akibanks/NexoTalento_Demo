@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de habilidades | NexoTalento</title>
+  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/componentes.css">
+  <link rel="stylesheet" href="../assets/css/administrador.css">
+  <script src="../assets/js/modales.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../index.html"><img src="../assets/img/logo.svg" alt="" width="36" height="36">NexoTalento</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="unidades.html">Unidades académicas</a></li>
+          <li><a href="carreras.html">Carreras</a></li>
+          <li><a href="habilidades.html" aria-current="page">Habilidades</a></li>
+        </ul>
+      </nav>
+      <a href="unidades.html"><span class="avatar">RM</span><span>Lic. Roberto Méndez<small>Administración</small></span></a>
+    </header>
+
+    <section id="encabezado" aria-labelledby="titulo-pagina">
+      <h1 id="titulo-pagina">Catálogo de habilidades</h1>
+      <p>Competencias que los estudiantes declaran en su perfil y que las empresas usan como requisitos. Cada área debe tener al menos 10 habilidades activas.</p>
+      <p><button type="button" data-abrir="nueva-habilidad">Agregar habilidad</button></p>
+    </section>
+
+    <section id="cobertura" aria-label="Cobertura por área">
+      <dl class="metricas">
+        <div><dt>Ciencias Básicas e Ingeniería</dt><dd>12</dd><dd>Habilidades activas, mínimo 10</dd><dd><meter min="0" max="12" value="12">12 de 12</meter></dd></div>
+        <div><dt>Médico-Biológicas</dt><dd>12</dd><dd>Habilidades activas, mínimo 10</dd><dd><meter min="0" max="12" value="12">12 de 12</meter></dd></div>
+        <div><dt>Ciencias Sociales y Humanidades</dt><dd>12</dd><dd>Habilidades activas, mínimo 10</dd><dd><meter min="0" max="12" value="12">12 de 12</meter></dd></div>
+      </dl>
+    </section>
+
+    <section id="tabla" aria-label="Habilidades del catálogo">
+      <nav class="pestanas" aria-label="Filtrar por área">
+        <ul>
+          <li><a href="habilidades.html">Todas <small>36</small></a></li>
+          <li><a href="habilidades.html?area=1" aria-current="page">Ciencias Básicas e Ingeniería <small>12</small></a></li>
+          <li><a href="habilidades.html?area=2">Médico-Biológicas <small>12</small></a></li>
+          <li><a href="habilidades.html?area=3">Ciencias Sociales y Humanidades <small>12</small></a></li>
+        </ul>
+      </nav>
+      <figure class="panel">
+        <table>
+          <caption>Habilidades de Ciencias Básicas e Ingeniería</caption>
+          <thead>
+            <tr>
+              <th scope="col">Habilidad</th>
+              <th scope="col">Estudiantes que la declaran</th>
+              <th scope="col">Vacantes que la piden</th>
+              <th scope="col">Estado</th>
+              <th scope="col">Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Desarrollo de software</strong></td>
+              <td>214</td>
+              <td>63</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><button type="button" class="boton-secundario" data-abrir="desactivar" data-detalle="Desarrollo de software">Desactivar</button></td>
+            </tr>
+            <tr>
+              <td><strong>Análisis y modelado de datos</strong></td>
+              <td>167</td>
+              <td>41</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><button type="button" class="boton-secundario" data-abrir="desactivar" data-detalle="Análisis y modelado de datos">Desactivar</button></td>
+            </tr>
+            <tr>
+              <td><strong>Diseño de algoritmos</strong></td>
+              <td>152</td>
+              <td>28</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><button type="button" class="boton-secundario" data-abrir="desactivar" data-detalle="Diseño de algoritmos">Desactivar</button></td>
+            </tr>
+            <tr>
+              <td><strong>Resolución de problemas técnicos</strong></td>
+              <td>198</td>
+              <td>37</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><button type="button" class="boton-secundario" data-abrir="desactivar" data-detalle="Resolución de problemas técnicos">Desactivar</button></td>
+            </tr>
+            <tr>
+              <td><strong>Análisis y diseño de sistemas</strong></td>
+              <td>121</td>
+              <td>22</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><button type="button" class="boton-secundario" data-abrir="desactivar" data-detalle="Análisis y diseño de sistemas">Desactivar</button></td>
+            </tr>
+            <tr>
+              <td><strong>Seguridad informática</strong></td>
+              <td>64</td>
+              <td>15</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><button type="button" class="boton-secundario" data-abrir="desactivar" data-detalle="Seguridad informática">Desactivar</button></td>
+            </tr>
+            <tr>
+              <td><strong>Simulación y modelado computacional</strong></td>
+              <td>38</td>
+              <td>6</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><button type="button" class="boton-secundario" data-abrir="desactivar" data-detalle="Simulación y modelado computacional">Desactivar</button></td>
+            </tr>
+            <tr>
+              <td><strong>Diseño y dibujo técnico</strong></td>
+              <td>12</td>
+              <td>4</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><button type="button" class="boton-secundario" data-abrir="desactivar" data-detalle="Diseño y dibujo técnico">Desactivar</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </figure>
+      <nav aria-label="Paginación">
+        <ul>
+          <li><a href="habilidades.html?area=1&amp;page=1" aria-current="page">1</a></li>
+          <li><a href="habilidades.html?area=1&amp;page=2">2</a></li>
+          <li><a href="habilidades.html?area=1&amp;page=2">Siguiente</a></li>
+        </ul>
+      </nav>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NexoTalento. Instituto Politécnico Nacional, Escuela Superior de Cómputo.</p>
+  </footer>
+
+  <dialog id="nueva-habilidad" aria-labelledby="titulo-habilidad">
+    <h2 id="titulo-habilidad">Agregar habilidad</h2>
+    <p>La habilidad estará disponible de inmediato en el perfil de los estudiantes y en el formulario de vacantes.</p>
+    <form action="habilidades.php" method="post">
+      <label>Nombre de la habilidad
+        <input type="text" name="nombre" maxlength="150" required>
+      </label>
+      <label>Área del conocimiento
+        <select name="area_id" required>
+          <option value="">Selecciona un área</option>
+          <option value="1">Ciencias Básicas e Ingeniería</option>
+          <option value="2">Médico-Biológicas</option>
+          <option value="3">Ciencias Sociales y Humanidades</option>
+        </select>
+      </label>
+      <label>Descripción
+        <textarea name="descripcion"></textarea>
+      </label>
+      <p><button class="boton boton-secundario" formmethod="dialog" formnovalidate value="cancelar">Cancelar</button><button type="submit">Agregar habilidad</button></p>
+    </form>
+  </dialog>
+
+  <dialog id="desactivar" aria-labelledby="titulo-desactivar">
+    <h2 id="titulo-desactivar">¿Desactivar la habilidad?</h2>
+    <p><strong data-campo="habilidad">La habilidad</strong> dejará de ofrecerse en los formularios. Los perfiles y las vacantes que ya la usan la conservan.</p>
+    <form action="habilidades.php" method="post">
+      <p><button class="boton boton-secundario" formmethod="dialog" value="cancelar">Cancelar</button><button type="submit" class="boton-peligro">Desactivar</button></p>
+    </form>
+  </dialog>
+</body>
+</html>

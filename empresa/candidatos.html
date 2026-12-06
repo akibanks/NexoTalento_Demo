@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Candidatos | NexoTalento</title>
+  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/componentes.css">
+  <link rel="stylesheet" href="../assets/css/empresa.css">
+  <script src="../assets/js/modales.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../index.html"><img src="../assets/img/logo.svg" alt="" width="36" height="36">NexoTalento</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="vacantes.html" aria-current="page">Mis vacantes</a></li>
+          <li><a href="publicar-vacante.html">Publicar vacante</a></li>
+          <li><a href="planes.html">Planes de estudio</a></li>
+        </ul>
+      </nav>
+      <a href="vacantes.html"><span class="avatar">TN</span><span>TechNova Systems<small>Empresa verificada</small></span></a>
+    </header>
+
+    <section id="encabezado" aria-labelledby="titulo-pagina">
+      <nav aria-label="Ruta">
+        <ol>
+          <li><a href="vacantes.html">Mis vacantes</a></li>
+          <li aria-current="page">Candidatos</li>
+        </ol>
+      </nav>
+      <h1 id="titulo-pagina">Desarrollador Full Stack Jr. (React y Node.js)</h1>
+      <p>Candidatos postulados, ordenados por afinidad con los requisitos de la vacante.</p>
+      <p><a class="boton boton-secundario" href="publicar-vacante.html">Editar vacante</a></p>
+      <dl class="metricas">
+        <div><dt>Postulaciones</dt><dd>14</dd><dd>5 nuevas sin revisar</dd></div>
+        <div><dt>En entrevista</dt><dd>3</dd><dd>2 programadas esta semana</dd></div>
+        <div><dt>Afinidad promedio</dt><dd>71 %</dd><dd>Sobre 6 requisitos</dd></div>
+      </dl>
+    </section>
+
+    <section id="candidatos" aria-label="Candidatos postulados">
+      <nav class="pestanas" aria-label="Filtrar por estatus">
+        <ul>
+          <li><a href="candidatos.html" aria-current="page">Todos <small>14</small></a></li>
+          <li><a href="candidatos.html?estatus=ENVIADA">Nuevos <small>5</small></a></li>
+          <li><a href="candidatos.html?estatus=EN_REVISION">En revisión <small>4</small></a></li>
+          <li><a href="candidatos.html?estatus=ENTREVISTA">Entrevista <small>3</small></a></li>
+          <li><a href="candidatos.html?estatus=RECHAZADA">Descartados <small>2</small></a></li>
+        </ul>
+      </nav>
+
+      <article aria-labelledby="candidato-1">
+        <span class="avatar">CR</span>
+        <hgroup>
+          <h2 id="candidato-1">Carlos Eduardo Ramírez Ortiz</h2>
+          <p>Ingeniería en Sistemas Computacionales, ESCOM, 8.º semestre</p>
+        </hgroup>
+        <ul class="etiquetas">
+          <li data-tipo="cumple">React.js</li>
+          <li data-tipo="cumple">Node.js</li>
+          <li data-tipo="cumple">PostgreSQL</li>
+          <li data-tipo="cumple">Git y GitHub</li>
+          <li data-tipo="cumple">JavaScript</li>
+          <li data-tipo="falta">Docker</li>
+        </ul>
+        <p><strong>83 %</strong>de afinidad<meter min="0" max="100" value="83">83 %</meter><span class="estado" data-estado="entrevista">Entrevista</span></p>
+        <details>
+          <summary>Ver resumen del candidato</summary>
+          <dl>
+            <div><dt>Correo</dt><dd>c.ramirez@alumno.ipn.mx</dd></div>
+            <div><dt>Teléfono</dt><dd>55 4189 2310</dd></div>
+            <div><dt>Disponibilidad</dt><dd>30 horas por semana</dd></div>
+            <div><dt>Postulado</dt><dd>18 de febrero de 2026</dd></div>
+          </dl>
+          <p>Estudiante de último año con año y medio de proyectos prácticos: APIs REST con Node.js y Express y aplicaciones de una sola página con React. Implementó el sistema de reservas del laboratorio de su escuela.</p>
+        </details>
+        <p><a class="boton boton-secundario" href="documentos/cv-carlos-ramirez.pdf">Descargar CV</a><button type="button" data-abrir="estatus" data-detalle="Carlos Eduardo Ramírez Ortiz">Cambiar estatus</button></p>
+      </article>
+
+      <article aria-labelledby="candidato-2">
+        <span class="avatar">MS</span>
+        <hgroup>
+          <h2 id="candidato-2">Mariana Sofía Ramos Soto</h2>
+          <p>Ingeniería en Sistemas Computacionales, ESCOM, 8.º semestre</p>
+        </hgroup>
+        <ul class="etiquetas">
+          <li data-tipo="cumple">React.js</li>
+          <li data-tipo="cumple">JavaScript</li>
+          <li data-tipo="cumple">Node.js</li>
+          <li data-tipo="cumple">Git y GitHub</li>
+          <li data-tipo="cumple">PostgreSQL</li>
+          <li data-tipo="falta">Docker</li>
+        </ul>
+        <p><strong>83 %</strong>de afinidad<meter min="0" max="100" value="83">83 %</meter><span class="estado" data-estado="revision">En revisión</span></p>
+        <details>
+          <summary>Ver resumen del candidato</summary>
+          <dl>
+            <div><dt>Correo</dt><dd>mariana.ramos@alumno.ipn.mx</dd></div>
+            <div><dt>Teléfono</dt><dd>55 3021 7781</dd></div>
+            <div><dt>Disponibilidad</dt><dd>Medio tiempo</dd></div>
+            <div><dt>Postulada</dt><dd>18 de febrero de 2026</dd></div>
+          </dl>
+          <p>Enfocada en desarrollo frontend y ciencia de datos. Participó en un proyecto de análisis para la detección temprana de deserción escolar.</p>
+        </details>
+        <p><a class="boton boton-secundario" href="documentos/cv-mariana-ramos.pdf">Descargar CV</a><button type="button" data-abrir="estatus" data-detalle="Mariana Sofía Ramos Soto">Cambiar estatus</button></p>
+      </article>
+
+      <article aria-labelledby="candidato-3">
+        <span class="avatar">AM</span>
+        <hgroup>
+          <h2 id="candidato-3">Alejandro Morales Vega</h2>
+          <p>Licenciatura en Ciencia de Datos, ESCOM, 7.º semestre</p>
+        </hgroup>
+        <ul class="etiquetas">
+          <li data-tipo="cumple">JavaScript</li>
+          <li data-tipo="cumple">PostgreSQL</li>
+          <li data-tipo="cumple">Git y GitHub</li>
+          <li data-tipo="falta">React.js</li>
+          <li data-tipo="falta">Node.js</li>
+          <li data-tipo="falta">Docker</li>
+        </ul>
+        <p><strong>50 %</strong>de afinidad<meter min="0" max="100" value="50">50 %</meter><span class="estado" data-estado="enviada">Nuevo</span></p>
+        <details>
+          <summary>Ver resumen del candidato</summary>
+          <dl>
+            <div><dt>Correo</dt><dd>a.morales@alumno.ipn.mx</dd></div>
+            <div><dt>Teléfono</dt><dd>55 6610 4402</dd></div>
+            <div><dt>Disponibilidad</dt><dd>20 horas por semana</dd></div>
+            <div><dt>Postulado</dt><dd>21 de febrero de 2026</dd></div>
+          </dl>
+          <p>Interesado en ingeniería de datos y visualización. Ha trabajado con bases de datos relacionales y tableros en proyectos escolares.</p>
+        </details>
+        <p><a class="boton boton-secundario" href="documentos/cv-alejandro-morales.pdf">Descargar CV</a><button type="button" data-abrir="estatus" data-detalle="Alejandro Morales Vega">Cambiar estatus</button></p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NexoTalento. Instituto Politécnico Nacional, Escuela Superior de Cómputo.</p>
+  </footer>
+
+  <dialog id="estatus" aria-labelledby="titulo-estatus">
+    <h2 id="titulo-estatus">Cambiar estatus</h2>
+    <p>Candidato: <strong data-campo="candidato">seleccionado</strong>. El estudiante verá el nuevo estatus en su lista de postulaciones.</p>
+    <form action="postulacion-estatus.php" method="post">
+      <label>Nuevo estatus
+        <select name="estatus" required>
+          <option value="">Selecciona un estatus</option>
+          <option value="EN_REVISION">En revisión</option>
+          <option value="ENTREVISTA">Entrevista</option>
+          <option value="SELECCIONADO">Seleccionado</option>
+          <option value="RECHAZADA">Descartado</option>
+        </select>
+      </label>
+      <p><button class="boton boton-secundario" formmethod="dialog" formnovalidate value="cancelar">Cancelar</button><button type="submit">Guardar estatus</button></p>
+    </form>
+  </dialog>
+</body>
+</html>

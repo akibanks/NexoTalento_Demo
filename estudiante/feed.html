@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vacantes para ti | NexoTalento</title>
+  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/componentes.css">
+  <link rel="stylesheet" href="../assets/css/estudiante.css">
+  <script src="../assets/js/modales.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../index.html"><img src="../assets/img/logo.svg" alt="" width="36" height="36">NexoTalento</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="feed.html" aria-current="page">Vacantes</a></li>
+          <li><a href="postulaciones.html">Mis postulaciones</a></li>
+          <li><a href="perfil.html">Mi perfil</a></li>
+        </ul>
+      </nav>
+      <a href="perfil.html"><span class="avatar">MR</span><span>Mariana Ramos<small>ESCOM, 8.º semestre</small></span></a>
+    </header>
+
+    <section id="encabezado" aria-labelledby="titulo-pagina">
+      <h1 id="titulo-pagina">Vacantes para ti</h1>
+      <p>Ordenadas por afinidad con tu perfil de Ingeniería en Sistemas Computacionales. Ajusta los filtros para acotar la búsqueda.</p>
+    </section>
+
+    <section id="buscador" aria-label="Búsqueda de vacantes">
+      <aside id="filtros" class="panel" aria-label="Filtros">
+        <form id="busqueda" action="feed.html" method="get" role="search">
+          <label>Palabra clave
+            <input type="search" name="q" maxlength="100" placeholder="Puesto, tecnología o empresa">
+          </label>
+          <label>Área del conocimiento
+            <select name="area_id">
+              <option value="">Todas las áreas</option>
+              <option value="1" selected>Ciencias Básicas e Ingeniería</option>
+              <option value="2">Médico-Biológicas</option>
+              <option value="3">Ciencias Sociales y Humanidades</option>
+            </select>
+          </label>
+          <fieldset>
+            <legend>Modalidad</legend>
+            <label><input type="checkbox" name="modalidad[]" value="PRESENCIAL">Presencial</label>
+            <label><input type="checkbox" name="modalidad[]" value="HIBRIDO" checked>Híbrido</label>
+            <label><input type="checkbox" name="modalidad[]" value="REMOTO" checked>Remoto</label>
+          </fieldset>
+          <fieldset>
+            <legend>Tipo de jornada</legend>
+            <label><input type="checkbox" name="jornada[]" value="BECARIO_PRACTICAS" checked>Becario o prácticas</label>
+            <label><input type="checkbox" name="jornada[]" value="MEDIO_TIEMPO">Medio tiempo</label>
+            <label><input type="checkbox" name="jornada[]" value="TIEMPO_COMPLETO" checked>Tiempo completo</label>
+          </fieldset>
+          <fieldset>
+            <legend>Sueldo neto mensual</legend>
+            <label>Mínimo
+              <input type="number" name="sueldo_min" min="0" step="500" value="15000">
+            </label>
+            <label>Máximo
+              <input type="number" name="sueldo_max" min="0" step="500" value="25000">
+            </label>
+          </fieldset>
+          <p>
+            <label><input type="checkbox" name="solo_elegibles" value="1" checked>Sólo vacantes para mi semestre</label>
+            <label><input type="checkbox" name="ocultar_postuladas" value="1">Ocultar las que ya postulé</label>
+          </p>
+          <button type="submit">Aplicar filtros</button>
+        </form>
+      </aside>
+
+      <section id="vacantes" aria-label="Resultados">
+        <p>4 vacantes encontradas
+          <label>Ordenar por
+            <select name="orden" form="busqueda">
+              <option value="afinidad">Mayor afinidad</option>
+              <option value="recientes">Más recientes</option>
+              <option value="sueldo">Mejor sueldo</option>
+            </select>
+          </label>
+        </p>
+
+        <article aria-labelledby="vacante-1">
+          <ul class="etiquetas">
+            <li data-tipo="area">Ciencias Básicas e Ingeniería</li>
+            <li>Becario o prácticas</li>
+          </ul>
+          <h2 id="vacante-1">Desarrollador Full Stack Jr. (React y Node.js)</h2>
+          <p>TechNova Systems, empresa verificada</p>
+          <dl>
+            <div><dt>Sueldo neto mensual</dt><dd>$22,000 MXN</dd></div>
+            <div><dt>Modalidad</dt><dd>Híbrido</dd></div>
+            <div><dt>Ubicación</dt><dd>Polanco, CDMX</dd></div>
+            <div><dt>Semestre mínimo</dt><dd>7.º</dd></div>
+          </dl>
+          <p><strong>83 %</strong>de afinidad: cumples 5 de 6 requisitos<meter min="0" max="100" value="83">83 %</meter></p>
+          <ul class="etiquetas">
+            <li data-tipo="cumple">React.js</li>
+            <li data-tipo="cumple">JavaScript</li>
+            <li data-tipo="cumple">Node.js</li>
+            <li data-tipo="cumple">Git y GitHub</li>
+            <li data-tipo="cumple">PostgreSQL</li>
+            <li data-tipo="falta">Docker</li>
+          </ul>
+          <details>
+            <summary>Ver descripción de la vacante</summary>
+            <p>Te integrarás al equipo de producto para construir interfaces en React y servicios REST en Node.js. Trabajarás con revisiones de código, pruebas automatizadas y despliegues semanales, acompañado por un desarrollador senior.</p>
+          </details>
+          <p><button type="button" data-abrir="postular" data-detalle="Desarrollador Full Stack Jr. en TechNova Systems">Postularme</button></p>
+        </article>
+
+        <article aria-labelledby="vacante-2">
+          <ul class="etiquetas">
+            <li data-tipo="area">Ciencias Básicas e Ingeniería</li>
+            <li>Programa trainee</li>
+          </ul>
+          <h2 id="vacante-2">Data Engineer Trainee</h2>
+          <p>SoftTek Global Labs, empresa verificada</p>
+          <dl>
+            <div><dt>Sueldo neto mensual</dt><dd>$18,500 MXN</dd></div>
+            <div><dt>Modalidad</dt><dd>Remoto</dd></div>
+            <div><dt>Ubicación</dt><dd>Nacional</dd></div>
+            <div><dt>Semestre mínimo</dt><dd>8.º</dd></div>
+          </dl>
+          <p><strong>60 %</strong>de afinidad: cumples 3 de 5 requisitos<meter min="0" max="100" value="60">60 %</meter></p>
+          <ul class="etiquetas">
+            <li data-tipo="cumple">Python</li>
+            <li data-tipo="cumple">SQL</li>
+            <li data-tipo="cumple">Análisis de datos</li>
+            <li data-tipo="falta">Apache Spark</li>
+            <li data-tipo="falta">Apache Airflow</li>
+          </ul>
+          <details>
+            <summary>Ver descripción de la vacante</summary>
+            <p>Diseñarás flujos de datos para alimentar tableros de negocio. El programa dura seis meses e incluye capacitación en procesamiento distribuido y orquestación de tareas.</p>
+          </details>
+          <p><button type="button" data-abrir="postular" data-detalle="Data Engineer Trainee en SoftTek Global Labs">Postularme</button></p>
+        </article>
+
+        <article aria-labelledby="vacante-3">
+          <ul class="etiquetas">
+            <li data-tipo="area">Ciencias Básicas e Ingeniería</li>
+            <li>Tiempo completo</li>
+          </ul>
+          <h2 id="vacante-3">Analista Jr. de Procesos y Transformación Digital</h2>
+          <p>Grupo Altavista Consultores, empresa verificada</p>
+          <dl>
+            <div><dt>Sueldo neto mensual</dt><dd>$20,000 MXN</dd></div>
+            <div><dt>Modalidad</dt><dd>Híbrido</dd></div>
+            <div><dt>Ubicación</dt><dd>Santa Fe, CDMX</dd></div>
+            <div><dt>Semestre mínimo</dt><dd>8.º</dd></div>
+          </dl>
+          <p><strong>50 %</strong>de afinidad: cumples 2 de 4 requisitos<meter min="0" max="100" value="50">50 %</meter></p>
+          <ul class="etiquetas">
+            <li data-tipo="cumple">Modelado de procesos</li>
+            <li data-tipo="cumple">Microsoft Excel</li>
+            <li data-tipo="falta">Power BI</li>
+            <li data-tipo="falta">SAP</li>
+          </ul>
+          <details>
+            <summary>Ver descripción de la vacante</summary>
+            <p>Apoyarás proyectos de automatización para clientes del sector financiero: levantamiento de procesos, propuestas de mejora y tableros de seguimiento.</p>
+          </details>
+          <p><button type="button" data-abrir="postular" data-detalle="Analista Jr. de Procesos y Transformación Digital en Grupo Altavista Consultores">Postularme</button></p>
+        </article>
+
+        <article aria-labelledby="vacante-4">
+          <ul class="etiquetas">
+            <li data-tipo="area">Ciencias Básicas e Ingeniería</li>
+            <li>Becario o prácticas</li>
+          </ul>
+          <h2 id="vacante-4">Becario de Soporte en Redes y Telecomunicaciones</h2>
+          <p>Red Andina Telecom, empresa verificada</p>
+          <dl>
+            <div><dt>Sueldo neto mensual</dt><dd>$15,000 MXN</dd></div>
+            <div><dt>Modalidad</dt><dd>Presencial</dd></div>
+            <div><dt>Ubicación</dt><dd>Lindavista, CDMX</dd></div>
+            <div><dt>Semestre mínimo</dt><dd>6.º</dd></div>
+          </dl>
+          <p><strong>25 %</strong>de afinidad: cumples 1 de 4 requisitos<meter min="0" max="100" value="25">25 %</meter></p>
+          <ul class="etiquetas">
+            <li data-tipo="cumple">Linux</li>
+            <li data-tipo="falta">Configuración de routers</li>
+            <li data-tipo="falta">Cableado estructurado</li>
+            <li data-tipo="falta">Diagnóstico de equipos</li>
+          </ul>
+          <details>
+            <summary>Ver descripción de la vacante</summary>
+            <p>Brindarás soporte a la red interna de oficinas corporativas: monitoreo, atención de incidencias y documentación de la infraestructura.</p>
+          </details>
+          <p><button type="button" data-abrir="postular" data-detalle="Becario de Soporte en Redes y Telecomunicaciones en Red Andina Telecom">Postularme</button></p>
+        </article>
+
+        <nav aria-label="Paginación">
+          <ul>
+            <li><a href="feed.html?page=1" aria-current="page">1</a></li>
+            <li><a href="feed.html?page=2">2</a></li>
+            <li><a href="feed.html?page=3">3</a></li>
+            <li><a href="feed.html?page=2">Siguiente</a></li>
+          </ul>
+        </nav>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NexoTalento. Instituto Politécnico Nacional, Escuela Superior de Cómputo.</p>
+  </footer>
+
+  <dialog id="postular" aria-labelledby="titulo-postular">
+    <h2 id="titulo-postular">Confirma tu postulación</h2>
+    <p>Vas a postularte a <strong data-campo="vacante">esta vacante</strong>. La empresa verá tu perfil, tu CV y la nota que escribas.</p>
+    <form action="postular.php" method="post">
+      <label>Nota de presentación
+        <textarea name="nota_estudiante" maxlength="2000" placeholder="Cuéntale a la empresa por qué te interesa la vacante."></textarea>
+        <small>Opcional. Máximo 2000 caracteres.</small>
+      </label>
+      <p><button class="boton boton-secundario" formmethod="dialog" formnovalidate value="cancelar">Cancelar</button><button type="submit">Enviar postulación</button></p>
+    </form>
+  </dialog>
+</body>
+</html>

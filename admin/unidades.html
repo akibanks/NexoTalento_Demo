@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unidades académicas | NexoTalento</title>
+  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/componentes.css">
+  <link rel="stylesheet" href="../assets/css/administrador.css">
+  <script src="../assets/js/modales.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../index.html"><img src="../assets/img/logo.svg" alt="" width="36" height="36">NexoTalento</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="unidades.html" aria-current="page">Unidades académicas</a></li>
+          <li><a href="carreras.html">Carreras</a></li>
+          <li><a href="habilidades.html">Habilidades</a></li>
+        </ul>
+      </nav>
+      <a href="unidades.html"><span class="avatar">RM</span><span>Lic. Roberto Méndez<small>Administración</small></span></a>
+    </header>
+
+    <section id="encabezado" aria-labelledby="titulo-pagina">
+      <h1 id="titulo-pagina">Unidades académicas</h1>
+      <p>Registra las escuelas que participan en la bolsa de trabajo y administra sus carreras.</p>
+      <p><button type="button" data-abrir="nueva-unidad">Registrar unidad</button></p>
+    </section>
+
+    <section id="herramientas" aria-label="Búsqueda">
+      <form action="unidades.html" method="get" role="search">
+        <label>Buscar unidad
+          <input type="search" name="q" placeholder="Nombre o siglas">
+        </label>
+        <label>Estado
+          <select name="activo">
+            <option value="">Todas</option>
+            <option value="1">Activas</option>
+            <option value="0">Inactivas</option>
+          </select>
+        </label>
+        <button type="submit" class="boton-secundario">Buscar</button>
+      </form>
+    </section>
+
+    <section id="tabla" aria-label="Unidades registradas">
+      <figure class="panel">
+        <table>
+          <caption>6 unidades académicas registradas</caption>
+          <thead>
+            <tr>
+              <th scope="col">Siglas</th>
+              <th scope="col">Unidad académica</th>
+              <th scope="col">Fundación</th>
+              <th scope="col">Carreras</th>
+              <th scope="col">Estado</th>
+              <th scope="col">Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>ESCOM</strong></td>
+              <td><strong>Escuela Superior de Cómputo</strong><small>Zacatenco, Ciudad de México</small></td>
+              <td>1993</td>
+              <td>3</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><a class="boton boton-secundario" href="carreras.html">Ver carreras</a></td>
+            </tr>
+            <tr>
+              <td><strong>UPIITA</strong></td>
+              <td><strong>Unidad Profesional Interdisciplinaria en Ingeniería y Tecnologías Avanzadas</strong><small>Ticomán, Ciudad de México</small></td>
+              <td>1996</td>
+              <td>5</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><a class="boton boton-secundario" href="carreras.html">Ver carreras</a></td>
+            </tr>
+            <tr>
+              <td><strong>ESIME</strong></td>
+              <td><strong>Escuela Superior de Ingeniería Mecánica y Eléctrica</strong><small>Zacatenco, Ciudad de México</small></td>
+              <td>1936</td>
+              <td>8</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><a class="boton boton-secundario" href="carreras.html">Ver carreras</a></td>
+            </tr>
+            <tr>
+              <td><strong>UPIICSA</strong></td>
+              <td><strong>Unidad Profesional Interdisciplinaria de Ingeniería y Ciencias Sociales y Administrativas</strong><small>Iztacalco, Ciudad de México</small></td>
+              <td>1972</td>
+              <td>6</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><a class="boton boton-secundario" href="carreras.html">Ver carreras</a></td>
+            </tr>
+            <tr>
+              <td><strong>ESCA</strong></td>
+              <td><strong>Escuela Superior de Comercio y Administración</strong><small>Santo Tomás, Ciudad de México</small></td>
+              <td>1845</td>
+              <td>4</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><a class="boton boton-secundario" href="carreras.html">Ver carreras</a></td>
+            </tr>
+            <tr>
+              <td><strong>ENCB</strong></td>
+              <td><strong>Escuela Nacional de Ciencias Biológicas</strong><small>Santo Tomás, Ciudad de México</small></td>
+              <td>1934</td>
+              <td>0</td>
+              <td><span class="estado" data-estado="pausada">Inactiva</span></td>
+              <td><a class="boton boton-secundario" href="carreras.html">Ver carreras</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NexoTalento. Instituto Politécnico Nacional, Escuela Superior de Cómputo.</p>
+  </footer>
+
+  <dialog id="nueva-unidad" aria-labelledby="titulo-nueva">
+    <h2 id="titulo-nueva">Registrar unidad académica</h2>
+    <p>La unidad estará disponible en el registro de estudiantes en cuanto le agregues carreras.</p>
+    <form action="unidades.php" method="post">
+      <label>Nombre oficial
+        <input type="text" name="nombre" maxlength="200" required>
+      </label>
+      <label>Siglas
+        <input type="text" name="siglas" maxlength="20" required>
+      </label>
+      <label>Año de fundación
+        <input type="number" name="anio_fundacion" min="1801" max="2026">
+      </label>
+      <label>Ubicación
+        <input type="text" name="ubicacion" placeholder="Zacatenco, Ciudad de México">
+      </label>
+      <label>Descripción
+        <textarea name="descripcion"></textarea>
+      </label>
+      <p><button class="boton boton-secundario" formmethod="dialog" formnovalidate value="cancelar">Cancelar</button><button type="submit">Registrar unidad</button></p>
+    </form>
+  </dialog>
+</body>
+</html>

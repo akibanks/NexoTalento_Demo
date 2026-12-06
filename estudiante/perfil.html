@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi perfil | NexoTalento</title>
+  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/componentes.css">
+  <link rel="stylesheet" href="../assets/css/estudiante.css">
+  <script src="../assets/js/modales.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../index.html"><img src="../assets/img/logo.svg" alt="" width="36" height="36">NexoTalento</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="feed.html">Vacantes</a></li>
+          <li><a href="postulaciones.html">Mis postulaciones</a></li>
+          <li><a href="perfil.html" aria-current="page">Mi perfil</a></li>
+        </ul>
+      </nav>
+      <a href="perfil.html"><span class="avatar">MR</span><span>Mariana Ramos<small>ESCOM, 8.º semestre</small></span></a>
+    </header>
+
+    <section id="perfil" aria-labelledby="titulo-pagina">
+      <div id="tarjeta" class="panel">
+        <span class="avatar">MR</span>
+        <h1 id="titulo-pagina">Mariana Sofía Ramos Soto</h1>
+        <p>Ingeniería en Sistemas Computacionales</p>
+        <label>Perfil completo al 80 %
+          <progress max="100" value="80">80 %</progress>
+          <small>Agrega una certificación más para llegar al 100 %.</small>
+        </label>
+        <dl>
+          <div><dt>Unidad académica</dt><dd>Escuela Superior de Cómputo</dd></div>
+          <div><dt>Semestre actual</dt><dd>8.º semestre</dd></div>
+          <div><dt>Correo</dt><dd>mariana.ramos@alumno.ipn.mx</dd></div>
+          <div><dt>Teléfono</dt><dd>55 4189 2310</dd></div>
+          <div><dt>Edad</dt><dd>22 años</dd></div>
+        </dl>
+        <p><button type="button" data-abrir="editar-datos">Editar datos</button><a class="boton boton-secundario" href="../index.html">Cerrar sesión</a></p>
+      </div>
+
+      <section id="competencias" aria-label="Perfil profesional">
+        <section class="panel" aria-labelledby="titulo-resumen">
+          <h2 id="titulo-resumen">Resumen profesional</h2>
+          <p>Estudiante de último año enfocada en desarrollo frontend y ciencia de datos. He construido aplicaciones web con React y APIs REST con Node.js, y participé en un proyecto de análisis de datos para la detección de deserción escolar.</p>
+        </section>
+
+        <section id="habilidades" class="panel" aria-labelledby="titulo-habilidades">
+          <h2 id="titulo-habilidades">Habilidades</h2>
+          <p>Nivel de dominio autodeclarado, de 1 a 5. Las empresas las comparan con los requisitos de sus vacantes.</p>
+          <p><button type="button" class="boton-secundario" data-abrir="agregar-habilidad">Agregar habilidad</button></p>
+          <ul>
+            <li>Desarrollo de software <small>5 de 5</small><meter min="1" max="5" value="5">5 de 5</meter></li>
+            <li>Diseño de algoritmos <small>4 de 5</small><meter min="1" max="5" value="4">4 de 5</meter></li>
+            <li>Análisis y modelado de datos <small>4 de 5</small><meter min="1" max="5" value="4">4 de 5</meter></li>
+            <li>Análisis y diseño de sistemas <small>3 de 5</small><meter min="1" max="5" value="3">3 de 5</meter></li>
+            <li>Resolución de problemas técnicos <small>4 de 5</small><meter min="1" max="5" value="4">4 de 5</meter></li>
+            <li>Comunicación oral y escrita <small>3 de 5</small><meter min="1" max="5" value="3">3 de 5</meter></li>
+          </ul>
+        </section>
+
+        <section class="panel" aria-labelledby="titulo-tecnologias">
+          <h2 id="titulo-tecnologias">Tecnologías</h2>
+          <p>Lenguajes, frameworks y herramientas que usas con soltura.</p>
+          <ul class="etiquetas">
+            <li data-tipo="cumple">React</li>
+            <li data-tipo="cumple">JavaScript</li>
+            <li data-tipo="cumple">Node.js</li>
+            <li data-tipo="cumple">Python</li>
+            <li data-tipo="cumple">SQL</li>
+            <li data-tipo="cumple">PostgreSQL</li>
+            <li data-tipo="cumple">Git</li>
+            <li data-tipo="cumple">Figma</li>
+          </ul>
+        </section>
+
+        <section id="certificaciones" class="panel" aria-labelledby="titulo-certificaciones">
+          <h2 id="titulo-certificaciones">Certificaciones</h2>
+          <p>Cursos y constancias con documento probatorio.</p>
+          <ul>
+            <li><strong>AWS Certified Cloud Practitioner</strong><small>Amazon Web Services, marzo de 2025</small><a href="documentos/aws-cloud-practitioner.pdf">Ver documento</a></li>
+            <li><strong>Scrum Fundamentals Certified</strong><small>SCRUMstudy, octubre de 2024</small><a href="documentos/scrum-fundamentals.pdf">Ver documento</a></li>
+          </ul>
+        </section>
+
+        <section id="documentos" class="panel" aria-labelledby="titulo-documentos">
+          <h2 id="titulo-documentos">Currículum</h2>
+          <p>Las empresas descargan este archivo cuando revisan tu postulación.</p>
+          <ul>
+            <li><strong>CV_Mariana_Ramos.pdf</strong><small>PDF de 420 KB, actualizado el 2 de febrero de 2026</small><a href="documentos/cv-mariana-ramos.pdf">Descargar</a></li>
+          </ul>
+          <p><button type="button" class="boton-secundario" data-abrir="subir-cv">Reemplazar CV</button></p>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NexoTalento. Instituto Politécnico Nacional, Escuela Superior de Cómputo.</p>
+  </footer>
+
+  <dialog id="editar-datos" aria-labelledby="titulo-editar">
+    <h2 id="titulo-editar">Editar datos</h2>
+    <p>Mantén actualizado tu semestre para que el feed muestre las vacantes para las que eres elegible.</p>
+    <form action="perfil-editar.php" method="post">
+      <fieldset>
+        <legend>Datos de contacto y académicos</legend>
+        <label>Semestre actual
+          <input type="number" name="semestre_actual" min="1" max="15" value="8" required>
+        </label>
+        <label>Teléfono
+          <input type="tel" name="telefono" maxlength="20" value="55 4189 2310" autocomplete="tel">
+        </label>
+        <label>Resumen profesional
+          <textarea name="resumen_profesional" maxlength="1500">Estudiante de último año enfocada en desarrollo frontend y ciencia de datos.</textarea>
+        </label>
+      </fieldset>
+      <p><button class="boton boton-secundario" formmethod="dialog" formnovalidate value="cancelar">Cancelar</button><button type="submit">Guardar cambios</button></p>
+    </form>
+  </dialog>
+
+  <dialog id="agregar-habilidad" aria-labelledby="titulo-agregar">
+    <h2 id="titulo-agregar">Agregar habilidad</h2>
+    <p>Elige una habilidad del catálogo institucional e indica tu nivel de dominio.</p>
+    <form action="habilidades.php" method="post">
+      <label>Habilidad
+        <select name="habilidad_id" required>
+          <option value="">Selecciona una habilidad</option>
+          <option value="9">Gestión de proyectos de ingeniería</option>
+          <option value="11">Simulación y modelado computacional</option>
+          <option value="12">Seguridad informática</option>
+          <option value="28">Liderazgo de equipos</option>
+        </select>
+      </label>
+      <label>Nivel de dominio
+        <select name="nivel_dominio" required>
+          <option value="">Selecciona un nivel</option>
+          <option value="1">1, básico</option>
+          <option value="2">2, en desarrollo</option>
+          <option value="3">3, intermedio</option>
+          <option value="4">4, avanzado</option>
+          <option value="5">5, experto</option>
+        </select>
+      </label>
+      <p><button class="boton boton-secundario" formmethod="dialog" formnovalidate value="cancelar">Cancelar</button><button type="submit">Agregar</button></p>
+    </form>
+  </dialog>
+
+  <dialog id="subir-cv" aria-labelledby="titulo-cv">
+    <h2 id="titulo-cv">Reemplazar CV</h2>
+    <p>El archivo nuevo sustituye al actual en todas tus postulaciones.</p>
+    <form action="documentos.php" method="post" enctype="multipart/form-data">
+      <label>Archivo PDF
+        <input type="file" name="cv" accept="application/pdf" required>
+        <small>Máximo 5 MB.</small>
+      </label>
+      <p><button class="boton boton-secundario" formmethod="dialog" formnovalidate value="cancelar">Cancelar</button><button type="submit">Subir archivo</button></p>
+    </form>
+  </dialog>
+</body>
+</html>

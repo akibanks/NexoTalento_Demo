@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registrar empresa | NexoTalento</title>
+  <meta name="description" content="Registra tu empresa en NexoTalento para publicar vacantes dirigidas a estudiantes y egresados.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/componentes.css">
+  <link rel="stylesheet" href="assets/css/publico.css">
+  <script src="assets/js/modales.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="index.html"><img src="assets/img/logo.svg" alt="" width="36" height="36">NexoTalento</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#empresas">Para empresas</a></li>
+          <li><a href="index.html#unidades">Unidades académicas</a></li>
+        </ul>
+      </nav>
+      <p><a href="login-empresa.html">Iniciar sesión</a></p>
+    </header>
+
+    <section id="registro" aria-labelledby="titulo-registro">
+      <h1 id="titulo-registro">Registra tu empresa</h1>
+      <p>Después del registro, la administración valida tus datos. Una vez validada, podrás publicar vacantes y revisar candidatos.</p>
+      <nav class="pestanas" aria-label="Tipo de cuenta">
+        <ul>
+          <li><a href="registro.html">Soy estudiante o egresado</a></li>
+          <li><a href="registro-empresa.html" aria-current="page">Soy empresa</a></li>
+        </ul>
+      </nav>
+
+      <form class="panel" action="registro-empresa.php" method="post" enctype="multipart/form-data">
+        <fieldset>
+          <legend>Datos de acceso</legend>
+          <label class="campo-completo">Correo corporativo
+            <input type="email" name="correo" placeholder="reclutamiento@empresa.com" autocomplete="email" required>
+            <small>Un dominio propio de la empresa agiliza la validación.</small>
+          </label>
+          <label>Contraseña
+            <input type="password" name="password" minlength="8" autocomplete="new-password" required>
+            <small>Mínimo 8 caracteres.</small>
+          </label>
+          <label>Confirma tu contraseña
+            <input type="password" name="password_confirmacion" minlength="8" autocomplete="new-password" required>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Datos de la empresa</legend>
+          <label>Nombre comercial
+            <input type="text" name="nombre_comercial" maxlength="150" autocomplete="organization" required>
+          </label>
+          <label>Razón social
+            <input type="text" name="razon_social" maxlength="200" required>
+          </label>
+          <label>RFC
+            <input type="text" name="rfc" minlength="12" maxlength="13" pattern="[A-ZÑ&amp;]{3,4}[0-9]{6}[A-Z0-9]{3}" required>
+            <small>12 caracteres para persona moral o 13 para persona física.</small>
+          </label>
+          <label>Giro o sector
+            <select name="sector_giro" required>
+              <option value="">Selecciona un sector</option>
+              <option>Tecnología y software</option>
+              <option>Finanzas y banca</option>
+              <option>Manufactura e industria</option>
+              <option>Salud y farmacéutica</option>
+              <option>Consultoría y servicios profesionales</option>
+              <option>Logística y comercio exterior</option>
+              <option>Otro sector</option>
+            </select>
+          </label>
+          <label>Tamaño de la empresa
+            <select name="tamano_empresa" required>
+              <option value="">Número de colaboradores</option>
+              <option value="1_10">De 1 a 10</option>
+              <option value="11_50">De 11 a 50</option>
+              <option value="51_250">De 51 a 250</option>
+              <option value="MAS_250">Más de 250</option>
+            </select>
+          </label>
+          <label>Sitio web
+            <input type="url" name="sitio_web" maxlength="255" placeholder="https://empresa.com" autocomplete="url">
+          </label>
+          <label class="campo-completo">Ubicación
+            <input type="text" name="ubicacion" maxlength="255" placeholder="Calle, colonia, alcaldía y ciudad" autocomplete="address-line1" required>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Contacto de reclutamiento</legend>
+          <label>Nombre del contacto
+            <input type="text" name="nombre_contacto" maxlength="150" autocomplete="name" required>
+          </label>
+          <label>Cargo
+            <input type="text" name="cargo_contacto" maxlength="100" placeholder="Coordinación de talento" autocomplete="organization-title">
+          </label>
+          <label>Teléfono
+            <input type="tel" name="telefono_contacto" maxlength="20" autocomplete="tel" required>
+          </label>
+          <label>Logotipo
+            <input type="file" name="logotipo" accept="image/jpeg,image/png,image/webp">
+            <small>JPG, PNG o WebP de hasta 2 MB.</small>
+          </label>
+        </fieldset>
+
+        <p>
+          <label><input type="checkbox" name="acepta_terminos" value="1" required>Acepto los términos de uso y el aviso de privacidad</label>
+          <button type="button" class="boton-texto" data-abrir="terminos">Leer términos y aviso de privacidad</button>
+          <button type="submit">Enviar registro</button>
+        </p>
+      </form>
+
+      <aside class="panel" aria-labelledby="titulo-validacion">
+        <h2 id="titulo-validacion">Cómo se valida tu empresa</h2>
+        <ul>
+          <li><strong>Revisión de datos fiscales</strong>La administración confirma tu RFC y tu razón social.</li>
+          <li><strong>Confirmación del contacto</strong>Verificamos el correo y el teléfono del responsable.</li>
+          <li><strong>Insignia de empresa verificada</strong>Al aprobarse, tus vacantes se publican con la insignia visible para los estudiantes.</li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NexoTalento. Instituto Politécnico Nacional, Escuela Superior de Cómputo.</p>
+  </footer>
+
+  <dialog id="terminos" aria-labelledby="titulo-terminos">
+    <h2 id="titulo-terminos">Términos de uso y aviso de privacidad</h2>
+    <p>Los datos de tu empresa se usan para validar su identidad y mostrarla en las vacantes que publiques. Los datos de los estudiantes que recibas sólo pueden usarse para el proceso de selección de la vacante correspondiente.</p>
+    <p>Puedes actualizar la información de tu empresa en cualquier momento desde su perfil.</p>
+    <form method="dialog">
+      <p><button value="entendido">Entendido</button></p>
+    </form>
+  </dialog>
+</body>
+</html>

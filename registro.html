@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crear cuenta de estudiante | NexoTalento</title>
+  <meta name="description" content="Crea tu cuenta de estudiante o egresado en NexoTalento y recibe vacantes según tu afinidad.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/componentes.css">
+  <link rel="stylesheet" href="assets/css/publico.css">
+  <script src="assets/js/modales.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="index.html"><img src="assets/img/logo.svg" alt="" width="36" height="36">NexoTalento</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#empresas">Para empresas</a></li>
+          <li><a href="index.html#unidades">Unidades académicas</a></li>
+        </ul>
+      </nav>
+      <p><a href="login.html">Iniciar sesión</a></p>
+    </header>
+
+    <section id="registro" aria-labelledby="titulo-registro">
+      <h1 id="titulo-registro">Crea tu cuenta</h1>
+      <p>Con tu perfil completo, NexoTalento calcula tu afinidad con cada vacante y te muestra primero las que más te convienen.</p>
+      <nav class="pestanas" aria-label="Tipo de cuenta">
+        <ul>
+          <li><a href="registro.html" aria-current="page">Soy estudiante o egresado</a></li>
+          <li><a href="registro-empresa.html">Soy empresa</a></li>
+        </ul>
+      </nav>
+
+      <form class="panel" action="registro.php" method="post" enctype="multipart/form-data">
+        <fieldset>
+          <legend>Datos de acceso</legend>
+          <label class="campo-completo">Correo electrónico
+            <input type="email" name="correo" placeholder="nombre@alumno.ipn.mx" autocomplete="email" required>
+            <small>Usa tu correo institucional para obtener la insignia de estudiante validado.</small>
+          </label>
+          <label>Contraseña
+            <input type="password" name="password" minlength="8" autocomplete="new-password" required>
+            <small>Mínimo 8 caracteres.</small>
+          </label>
+          <label>Confirma tu contraseña
+            <input type="password" name="password_confirmacion" minlength="8" autocomplete="new-password" required>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Datos personales</legend>
+          <label>Nombre o nombres
+            <input type="text" name="nombre" maxlength="100" autocomplete="given-name" required>
+          </label>
+          <label>Apellidos
+            <input type="text" name="apellidos" maxlength="120" autocomplete="family-name" required>
+          </label>
+          <label>Fecha de nacimiento
+            <input type="date" name="fecha_nacimiento" autocomplete="bday" required>
+          </label>
+          <label>Sexo
+            <select name="sexo">
+              <option value="NO_ESPECIFICA">Prefiero no especificar</option>
+              <option value="FEMENINO">Femenino</option>
+              <option value="MASCULINO">Masculino</option>
+            </select>
+          </label>
+          <label>Teléfono de contacto
+            <input type="tel" name="telefono" maxlength="20" placeholder="55 1234 5678" autocomplete="tel">
+          </label>
+          <label>Fotografía de perfil
+            <input type="file" name="foto" accept="image/jpeg,image/png,image/webp">
+            <small>JPG, PNG o WebP de hasta 2 MB.</small>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Datos académicos</legend>
+          <label>Unidad académica
+            <select name="unidad_id" required>
+              <option value="">Selecciona tu unidad</option>
+              <option value="1">ESCOM, Escuela Superior de Cómputo</option>
+              <option value="2">UPIITA, Ingeniería y Tecnologías Avanzadas</option>
+              <option value="3">ESIME, Ingeniería Mecánica y Eléctrica</option>
+              <option value="4">UPIICSA, Ingeniería y Ciencias Sociales</option>
+            </select>
+          </label>
+          <label>Carrera
+            <select name="carrera_id" required>
+              <option value="">Selecciona tu carrera</option>
+              <option value="1">Ingeniería en Sistemas Computacionales</option>
+              <option value="2">Ingeniería en Inteligencia Artificial</option>
+              <option value="3">Licenciatura en Ciencia de Datos</option>
+            </select>
+          </label>
+          <label>Boleta o matrícula
+            <input type="text" name="matricula" maxlength="40" placeholder="2022630123">
+          </label>
+          <label>Semestre actual
+            <input type="number" name="semestre_actual" min="1" max="15" required>
+          </label>
+        </fieldset>
+
+        <p>
+          <label><input type="checkbox" name="acepta_terminos" value="1" required>Acepto los términos de uso y el aviso de privacidad</label>
+          <button type="button" class="boton-texto" data-abrir="terminos">Leer términos y aviso de privacidad</button>
+          <button type="submit">Crear cuenta</button>
+        </p>
+      </form>
+
+      <aside class="panel" aria-labelledby="titulo-beneficios">
+        <h2 id="titulo-beneficios">Lo que obtienes</h2>
+        <ul>
+          <li><strong>Afinidad con cada vacante</strong>Sabes qué tanto encajas antes de postularte.</li>
+          <li><strong>Seguimiento de postulaciones</strong>Cada cambio de etapa queda registrado en tu panel.</li>
+          <li><strong>Visibilidad ante empresas</strong>Tu perfil puede aparecer como candidato sugerido en vacantes afines.</li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NexoTalento. Instituto Politécnico Nacional, Escuela Superior de Cómputo.</p>
+  </footer>
+
+  <dialog id="terminos" aria-labelledby="titulo-terminos">
+    <h2 id="titulo-terminos">Términos de uso y aviso de privacidad</h2>
+    <p>Tus datos personales y académicos se usan únicamente para operar la bolsa de trabajo: calcular tu afinidad con las vacantes y compartir tu perfil con las empresas a las que te postules o que te reciban como candidato sugerido.</p>
+    <p>Puedes actualizar tu información en cualquier momento o solicitar la cancelación de tu cuenta, con lo que se eliminan tu perfil, tus documentos y tus postulaciones.</p>
+    <form method="dialog">
+      <p><button value="entendido">Entendido</button></p>
+    </form>
+  </dialog>
+</body>
+</html>

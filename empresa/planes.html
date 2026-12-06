@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planes de estudio | NexoTalento</title>
+  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/componentes.css">
+  <link rel="stylesheet" href="../assets/css/empresa.css">
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../index.html"><img src="../assets/img/logo.svg" alt="" width="36" height="36">NexoTalento</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="vacantes.html">Mis vacantes</a></li>
+          <li><a href="publicar-vacante.html">Publicar vacante</a></li>
+          <li><a href="planes.html" aria-current="page">Planes de estudio</a></li>
+        </ul>
+      </nav>
+      <a href="vacantes.html"><span class="avatar">TN</span><span>TechNova Systems<small>Empresa verificada</small></span></a>
+    </header>
+
+    <section id="encabezado" aria-labelledby="titulo-pagina">
+      <h1 id="titulo-pagina">Planes de estudio</h1>
+      <p>Consulta las carreras de cada unidad académica y su perfil de egreso para definir los requisitos de tus vacantes.</p>
+    </section>
+
+    <section id="directorio" aria-label="Directorio de unidades académicas">
+      <nav aria-label="Unidades académicas">
+        <ul>
+          <li><a href="planes.html?unidad=1" aria-current="true"><abbr title="Escuela Superior de Cómputo">ESCOM</abbr>Escuela Superior de Cómputo<small>3 carreras</small></a></li>
+          <li><a href="planes.html?unidad=2"><abbr title="Unidad Profesional Interdisciplinaria en Ingeniería y Tecnologías Avanzadas">UPIITA</abbr>Ingeniería y Tecnologías Avanzadas<small>5 carreras</small></a></li>
+          <li><a href="planes.html?unidad=3"><abbr title="Escuela Superior de Ingeniería Mecánica y Eléctrica">ESIME</abbr>Ingeniería Mecánica y Eléctrica<small>8 carreras</small></a></li>
+          <li><a href="planes.html?unidad=4"><abbr title="Unidad Profesional Interdisciplinaria de Ingeniería y Ciencias Sociales y Administrativas">UPIICSA</abbr>Ingeniería y Ciencias Sociales<small>6 carreras</small></a></li>
+        </ul>
+      </nav>
+
+      <section aria-labelledby="titulo-unidad">
+        <h2 id="titulo-unidad">Escuela Superior de Cómputo</h2>
+        <p>Zacatenco, Ciudad de México. Modalidad escolarizada. Área de Ciencias Básicas e Ingeniería.</p>
+
+        <article aria-labelledby="carrera-1">
+          <ul class="etiquetas">
+            <li data-tipo="area">Ciencias Básicas e Ingeniería</li>
+            <li>Plan 2020</li>
+          </ul>
+          <h3 id="carrera-1">Ingeniería en Sistemas Computacionales</h3>
+          <p>Forma profesionales capaces de diseñar, desarrollar e implantar sistemas de software y de cómputo que resuelvan problemas de organizaciones públicas y privadas.</p>
+          <details>
+            <summary>Perfil de egreso</summary>
+            <p>Desarrolla software con metodologías de ingeniería, administra proyectos tecnológicos, diseña bases de datos y redes de computadoras, y se comunica con equipos multidisciplinarios.</p>
+          </details>
+          <p><a href="planes/isc-2020.pdf">Descargar mapa curricular en PDF</a></p>
+        </article>
+
+        <article aria-labelledby="carrera-2">
+          <ul class="etiquetas">
+            <li data-tipo="area">Ciencias Básicas e Ingeniería</li>
+            <li>Plan 2020</li>
+          </ul>
+          <h3 id="carrera-2">Licenciatura en Ciencia de Datos</h3>
+          <p>Prepara especialistas en obtener, procesar y analizar grandes volúmenes de datos para la toma de decisiones.</p>
+          <details>
+            <summary>Perfil de egreso</summary>
+            <p>Aplica estadística, aprendizaje automático y visualización de datos; construye flujos de datos confiables y comunica hallazgos a públicos no técnicos.</p>
+          </details>
+          <p><a href="planes/lcd-2020.pdf">Descargar mapa curricular en PDF</a></p>
+        </article>
+
+        <article aria-labelledby="carrera-3">
+          <ul class="etiquetas">
+            <li data-tipo="area">Ciencias Básicas e Ingeniería</li>
+            <li>Plan 2020</li>
+          </ul>
+          <h3 id="carrera-3">Ingeniería en Inteligencia Artificial</h3>
+          <p>Forma ingenieros que diseñan sistemas inteligentes capaces de aprender, razonar y percibir su entorno.</p>
+          <details>
+            <summary>Perfil de egreso</summary>
+            <p>Desarrolla modelos de aprendizaje automático y visión por computadora, integra soluciones de inteligencia artificial en productos de software y evalúa su impacto ético.</p>
+          </details>
+          <p><a href="planes/iia-2020.pdf">Descargar mapa curricular en PDF</a></p>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NexoTalento. Instituto Politécnico Nacional, Escuela Superior de Cómputo.</p>
+  </footer>
+</body>
+</html>

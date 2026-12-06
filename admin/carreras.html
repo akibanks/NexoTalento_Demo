@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carreras de la ESCOM | NexoTalento</title>
+  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/componentes.css">
+  <link rel="stylesheet" href="../assets/css/administrador.css">
+  <script src="../assets/js/modales.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../index.html"><img src="../assets/img/logo.svg" alt="" width="36" height="36">NexoTalento</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="unidades.html">Unidades académicas</a></li>
+          <li><a href="carreras.html" aria-current="page">Carreras</a></li>
+          <li><a href="habilidades.html">Habilidades</a></li>
+        </ul>
+      </nav>
+      <a href="unidades.html"><span class="avatar">RM</span><span>Lic. Roberto Méndez<small>Administración</small></span></a>
+    </header>
+
+    <section id="encabezado" aria-labelledby="titulo-pagina">
+      <nav aria-label="Ruta">
+        <ol>
+          <li><a href="unidades.html">Unidades académicas</a></li>
+          <li aria-current="page">ESCOM</li>
+        </ol>
+      </nav>
+      <h1 id="titulo-pagina">Carreras de la ESCOM</h1>
+      <p>Escuela Superior de Cómputo, Zacatenco, Ciudad de México. Los estudiantes eligen estas carreras al registrarse.</p>
+      <p><button type="button" data-abrir="nueva-carrera">Agregar carrera</button></p>
+    </section>
+
+    <section id="resumen" aria-label="Resumen de la unidad">
+      <dl class="metricas">
+        <div><dt>Carreras activas</dt><dd>3</dd><dd>Todas con plan de estudios vigente</dd></div>
+        <div><dt>Estudiantes registrados</dt><dd>412</dd><dd>38 nuevos este semestre</dd></div>
+        <div><dt>Vacantes afines abiertas</dt><dd>142</dd><dd>En Ciencias Básicas e Ingeniería</dd></div>
+      </dl>
+    </section>
+
+    <section id="tabla" aria-label="Carreras registradas">
+      <figure class="panel">
+        <table>
+          <caption>3 carreras registradas en la ESCOM</caption>
+          <thead>
+            <tr>
+              <th scope="col">Carrera</th>
+              <th scope="col">Área</th>
+              <th scope="col">Plan de estudios</th>
+              <th scope="col">Estudiantes</th>
+              <th scope="col">Estado</th>
+              <th scope="col">Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Ingeniería en Sistemas Computacionales</strong><small>Clave ISC-2020</small></td>
+              <td>Ciencias Básicas e Ingeniería</td>
+              <td><a href="planes/isc-2020.pdf">Plan 2020 en PDF</a></td>
+              <td>268</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><button type="button" class="boton-secundario" data-abrir="nueva-carrera">Editar</button></td>
+            </tr>
+            <tr>
+              <td><strong>Licenciatura en Ciencia de Datos</strong><small>Clave LCD-2020</small></td>
+              <td>Ciencias Básicas e Ingeniería</td>
+              <td><a href="planes/lcd-2020.pdf">Plan 2020 en PDF</a></td>
+              <td>79</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><button type="button" class="boton-secundario" data-abrir="nueva-carrera">Editar</button></td>
+            </tr>
+            <tr>
+              <td><strong>Ingeniería en Inteligencia Artificial</strong><small>Clave IIA-2020</small></td>
+              <td>Ciencias Básicas e Ingeniería</td>
+              <td><a href="planes/iia-2020.pdf">Plan 2020 en PDF</a></td>
+              <td>65</td>
+              <td><span class="estado" data-estado="activa">Activa</span></td>
+              <td><button type="button" class="boton-secundario" data-abrir="nueva-carrera">Editar</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NexoTalento. Instituto Politécnico Nacional, Escuela Superior de Cómputo.</p>
+  </footer>
+
+  <dialog id="nueva-carrera" aria-labelledby="titulo-carrera">
+    <h2 id="titulo-carrera">Carrera de la ESCOM</h2>
+    <p>Los perfiles de ingreso y egreso se muestran a las empresas en el directorio de planes de estudio.</p>
+    <form action="carreras.php" method="post">
+      <label>Nombre oficial
+        <input type="text" name="nombre" maxlength="200" required>
+      </label>
+      <label>Área del conocimiento
+        <select name="area_id" required>
+          <option value="">Selecciona un área</option>
+          <option value="1">Ciencias Básicas e Ingeniería</option>
+          <option value="2">Médico-Biológicas</option>
+          <option value="3">Ciencias Sociales y Humanidades</option>
+        </select>
+      </label>
+      <label>Clave oficial
+        <input type="text" name="clave_oficial" maxlength="50">
+      </label>
+      <label>Perfil de ingreso
+        <textarea name="perfil_ingreso" required></textarea>
+      </label>
+      <label>Perfil de egreso
+        <textarea name="perfil_egreso" required></textarea>
+      </label>
+      <label>Enlace al plan de estudios
+        <input type="url" name="plan_estudios_url" maxlength="500" placeholder="https://">
+      </label>
+      <p><button class="boton boton-secundario" formmethod="dialog" formnovalidate value="cancelar">Cancelar</button><button type="submit">Guardar carrera</button></p>
+    </form>
+  </dialog>
+</body>
+</html>

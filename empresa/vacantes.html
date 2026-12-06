@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel de reclutamiento | NexoTalento</title>
+  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/componentes.css">
+  <link rel="stylesheet" href="../assets/css/empresa.css">
+  <script src="../assets/js/modales.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../index.html"><img src="../assets/img/logo.svg" alt="" width="36" height="36">NexoTalento</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="vacantes.html" aria-current="page">Mis vacantes</a></li>
+          <li><a href="publicar-vacante.html">Publicar vacante</a></li>
+          <li><a href="planes.html">Planes de estudio</a></li>
+        </ul>
+      </nav>
+      <a href="vacantes.html"><span class="avatar">TN</span><span>TechNova Systems<small>Empresa verificada</small></span></a>
+    </header>
+
+    <section id="encabezado" aria-labelledby="titulo-pagina">
+      <h1 id="titulo-pagina">Panel de reclutamiento</h1>
+      <p>Gestiona tus vacantes y revisa a los estudiantes que se postularon a cada una.</p>
+      <p><a class="boton" href="publicar-vacante.html">Publicar vacante</a></p>
+    </section>
+
+    <section id="resumen" aria-label="Resumen">
+      <dl class="metricas">
+        <div><dt>Vacantes activas</dt><dd>5</dd><dd>Visibles para 3 unidades académicas</dd></div>
+        <div><dt>Postulaciones recibidas</dt><dd>38</dd><dd>12 en los últimos 7 días</dd></div>
+        <div><dt>Candidatos en entrevista</dt><dd>9</dd><dd>3 entrevistas programadas esta semana</dd></div>
+      </dl>
+    </section>
+
+    <section id="mis-vacantes" aria-label="Vacantes publicadas">
+      <nav class="pestanas" aria-label="Filtrar por estado">
+        <ul>
+          <li><a href="vacantes.html" aria-current="page">Todas <small>6</small></a></li>
+          <li><a href="vacantes.html?estado=ABIERTA">Activas <small>5</small></a></li>
+          <li><a href="vacantes.html?estado=CERRADA">Cerradas <small>1</small></a></li>
+        </ul>
+      </nav>
+
+      <article aria-labelledby="vacante-1">
+        <ul class="etiquetas">
+          <li data-tipo="area">Ciencias Básicas e Ingeniería</li>
+          <li>Becario o prácticas</li>
+        </ul>
+        <p class="estado" data-estado="activa">Activa</p>
+        <h2 id="vacante-1">Desarrollador Full Stack Jr. (React y Node.js)</h2>
+        <p>Híbrido en Polanco, CDMX</p>
+        <dl>
+          <div><dt>Sueldo neto mensual</dt><dd>$22,000 MXN</dd></div>
+          <div><dt>Publicada</dt><dd>Hace 3 días</dd></div>
+          <div><dt>Postulaciones</dt><dd>14</dd></div>
+          <div><dt>Afinidad promedio</dt><dd>71 %</dd></div>
+        </dl>
+        <p><strong>5 postulaciones nuevas</strong> desde tu última visita.</p>
+        <p><button type="button" class="boton-secundario" data-abrir="cerrar-vacante" data-detalle="Desarrollador Full Stack Jr. (React y Node.js)">Cerrar vacante</button><a class="boton boton-secundario" href="publicar-vacante.html">Editar</a><a class="boton" href="candidatos.html">Ver candidatos</a></p>
+      </article>
+
+      <article aria-labelledby="vacante-2">
+        <ul class="etiquetas">
+          <li data-tipo="area">Ciencias Básicas e Ingeniería</li>
+          <li>Tiempo completo</li>
+        </ul>
+        <p class="estado" data-estado="activa">Activa</p>
+        <h2 id="vacante-2">Trainee de Ciencia de Datos y Analítica</h2>
+        <p>Remoto, cobertura nacional</p>
+        <dl>
+          <div><dt>Sueldo neto mensual</dt><dd>$16,000 MXN</dd></div>
+          <div><dt>Publicada</dt><dd>Hace 1 semana</dd></div>
+          <div><dt>Postulaciones</dt><dd>9</dd></div>
+          <div><dt>Afinidad promedio</dt><dd>64 %</dd></div>
+        </dl>
+        <p><strong>3 candidatos</strong> cumplen todos los requisitos de Python y SQL.</p>
+        <p><button type="button" class="boton-secundario" data-abrir="cerrar-vacante" data-detalle="Trainee de Ciencia de Datos y Analítica">Cerrar vacante</button><a class="boton boton-secundario" href="publicar-vacante.html">Editar</a><a class="boton" href="candidatos.html">Ver candidatos</a></p>
+      </article>
+
+      <article aria-labelledby="vacante-3">
+        <ul class="etiquetas">
+          <li data-tipo="area">Ciencias Básicas e Ingeniería</li>
+          <li>Medio tiempo</li>
+        </ul>
+        <p class="estado" data-estado="pausada">Pausada</p>
+        <h2 id="vacante-3">Becario de Pruebas de Software y QA</h2>
+        <p>Presencial en Polanco, CDMX</p>
+        <dl>
+          <div><dt>Sueldo neto mensual</dt><dd>$11,000 MXN</dd></div>
+          <div><dt>Publicada</dt><dd>Hace 2 semanas</dd></div>
+          <div><dt>Postulaciones</dt><dd>11</dd></div>
+          <div><dt>Afinidad promedio</dt><dd>58 %</dd></div>
+        </dl>
+        <p>Pausada mientras se completan las entrevistas en curso. No aparece en el feed de los estudiantes.</p>
+        <p><a class="boton boton-secundario" href="publicar-vacante.html">Editar</a><a class="boton" href="candidatos.html">Ver candidatos</a></p>
+      </article>
+
+      <article aria-labelledby="vacante-4">
+        <ul class="etiquetas">
+          <li data-tipo="area">Ciencias Básicas e Ingeniería</li>
+          <li>Becario o prácticas</li>
+        </ul>
+        <p class="estado" data-estado="cerrada">Cerrada</p>
+        <h2 id="vacante-4">Desarrollador de Automatización QA</h2>
+        <p>Híbrido en Polanco, CDMX</p>
+        <dl>
+          <div><dt>Sueldo neto mensual</dt><dd>$14,000 MXN</dd></div>
+          <div><dt>Cerrada</dt><dd>12 de enero de 2026</dd></div>
+          <div><dt>Postulaciones</dt><dd>21</dd></div>
+          <div><dt>Seleccionados</dt><dd>2</dd></div>
+        </dl>
+        <p>Vacante cubierta. El historial de postulaciones se conserva para consulta.</p>
+        <p><a class="boton boton-secundario" href="candidatos.html">Ver historial</a></p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NexoTalento. Instituto Politécnico Nacional, Escuela Superior de Cómputo.</p>
+  </footer>
+
+  <dialog id="cerrar-vacante" aria-labelledby="titulo-cerrar">
+    <h2 id="titulo-cerrar">¿Cerrar la vacante?</h2>
+    <p>La vacante <strong data-campo="vacante">seleccionada</strong> dejará de aparecer en el feed y en los candidatos sugeridos. El historial de postulaciones se conserva.</p>
+    <form action="vacante-estado.php" method="post">
+      <p><button class="boton boton-secundario" formmethod="dialog" value="cancelar">Mantener abierta</button><button type="submit" class="boton-peligro">Cerrar vacante</button></p>
+    </form>
+  </dialog>
+</body>
+</html>

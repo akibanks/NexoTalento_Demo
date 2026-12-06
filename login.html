@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión | NexoTalento</title>
+  <meta name="description" content="Accede a NexoTalento como estudiante o egresado para consultar vacantes afines a tu perfil.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/componentes.css">
+  <link rel="stylesheet" href="assets/css/publico.css">
+  <script src="assets/js/modales.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="index.html"><img src="assets/img/logo.svg" alt="" width="36" height="36">NexoTalento</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#empresas">Para empresas</a></li>
+          <li><a href="index.html#unidades">Unidades académicas</a></li>
+        </ul>
+      </nav>
+      <p><a class="boton boton-secundario" href="registro.html">Crear cuenta</a></p>
+    </header>
+
+    <section id="acceso" aria-labelledby="titulo-acceso">
+      <h1 id="titulo-acceso">Inicia sesión</h1>
+      <p>Usa el correo y la contraseña con los que te registraste.</p>
+      <nav class="pestanas" aria-label="Tipo de cuenta">
+        <ul>
+          <li><a href="login.html" aria-current="page">Estudiante o egresado</a></li>
+          <li><a href="login-empresa.html">Empresa</a></li>
+        </ul>
+      </nav>
+      <form action="login.php" method="post">
+        <label>Correo electrónico
+          <input type="email" name="correo" placeholder="nombre@alumno.ipn.mx" autocomplete="email" required>
+        </label>
+        <label>Contraseña
+          <input type="password" name="password" autocomplete="current-password" required>
+        </label>
+        <p><button type="button" class="boton-texto" data-abrir="recuperar">¿Olvidaste tu contraseña?</button></p>
+        <button type="submit">Entrar</button>
+      </form>
+      <p>¿Aún no tienes cuenta? <a href="registro.html">Crea tu cuenta de estudiante</a></p>
+      <aside aria-label="Beneficios para estudiantes">
+        <hgroup>
+          <h2>Tu próxima vacante ya te está esperando</h2>
+          <p>Entra para ver las oportunidades ordenadas según tu afinidad y continuar con tus postulaciones.</p>
+        </hgroup>
+        <ul>
+          <li><strong>Vacantes afines primero</strong>El feed compara tus habilidades con los requisitos de cada empresa.</li>
+          <li><strong>Seguimiento en tiempo real</strong>Consulta si tu postulación está en revisión, en entrevista o seleccionada.</li>
+          <li><strong>Empresas verificadas</strong>Todas las empresas pasan por la validación de la institución.</li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NexoTalento. Instituto Politécnico Nacional, Escuela Superior de Cómputo.</p>
+  </footer>
+
+  <dialog id="recuperar" aria-labelledby="titulo-recuperar">
+    <h2 id="titulo-recuperar">Recupera tu contraseña</h2>
+    <p>Escribe el correo de tu cuenta y te enviaremos un enlace para crear una nueva contraseña.</p>
+    <form method="dialog">
+      <label>Correo electrónico
+        <input type="email" name="correo_recuperacion" autocomplete="email" required>
+      </label>
+      <p><button class="boton boton-secundario" value="cancelar" formnovalidate>Cancelar</button><button value="enviar">Enviar enlace</button></p>
+    </form>
+  </dialog>
+</body>
+</html>

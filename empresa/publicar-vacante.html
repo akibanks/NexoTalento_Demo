@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publicar vacante | NexoTalento</title>
+  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/componentes.css">
+  <link rel="stylesheet" href="../assets/css/empresa.css">
+  <script src="../assets/js/modales.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../index.html"><img src="../assets/img/logo.svg" alt="" width="36" height="36">NexoTalento</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="vacantes.html">Mis vacantes</a></li>
+          <li><a href="publicar-vacante.html" aria-current="page">Publicar vacante</a></li>
+          <li><a href="planes.html">Planes de estudio</a></li>
+        </ul>
+      </nav>
+      <a href="vacantes.html"><span class="avatar">TN</span><span>TechNova Systems<small>Empresa verificada</small></span></a>
+    </header>
+
+    <section id="encabezado" aria-labelledby="titulo-pagina">
+      <nav aria-label="Ruta">
+        <ol>
+          <li><a href="vacantes.html">Mis vacantes</a></li>
+          <li aria-current="page">Publicar vacante</li>
+        </ol>
+      </nav>
+      <h1 id="titulo-pagina">Publicar vacante</h1>
+      <p>La vacante aparecerá en el feed de los estudiantes en cuanto la publiques. Los requisitos que marques se usan para calcular la afinidad.</p>
+    </section>
+
+    <section id="formulario" aria-label="Datos de la vacante">
+      <form id="nueva-vacante" class="panel" action="publicar-vacante.php" method="post">
+        <fieldset>
+          <legend>Información del puesto</legend>
+          <label class="campo-completo">Título del puesto
+            <input type="text" name="titulo_puesto" maxlength="160" placeholder="Desarrollador Full Stack Jr. (React y Node.js)" required>
+            <small>Usa el nombre con el que los estudiantes buscarían el puesto. Máximo 160 caracteres.</small>
+          </label>
+          <label class="campo-completo">Descripción
+            <textarea name="descripcion" required placeholder="Objetivo del puesto, responsabilidades, equipo de trabajo y lo que aprenderá la persona seleccionada."></textarea>
+          </label>
+          <label>Área del conocimiento
+            <select name="area_id" required>
+              <option value="">Selecciona un área</option>
+              <option value="1">Ciencias Básicas e Ingeniería</option>
+              <option value="2">Médico-Biológicas</option>
+              <option value="3">Ciencias Sociales y Humanidades</option>
+            </select>
+          </label>
+          <label>Semestre mínimo
+            <input type="number" name="semestre_minimo" min="1" max="15" value="1" required>
+            <small>Los estudiantes de semestres anteriores no podrán postularse.</small>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Condiciones</legend>
+          <label>Modalidad
+            <select name="modalidad" required>
+              <option value="">Selecciona una modalidad</option>
+              <option value="PRESENCIAL">Presencial</option>
+              <option value="HIBRIDO">Híbrido</option>
+              <option value="REMOTO">Remoto</option>
+            </select>
+          </label>
+          <label>Tipo de jornada
+            <select name="tipo_jornada" required>
+              <option value="">Selecciona un tipo</option>
+              <option value="BECARIO_PRACTICAS">Becario o prácticas</option>
+              <option value="MEDIO_TIEMPO">Medio tiempo</option>
+              <option value="TIEMPO_COMPLETO">Tiempo completo</option>
+            </select>
+          </label>
+          <label>Sueldo neto mensual en MXN
+            <input type="number" name="sueldo_neto" min="1" step="500" placeholder="18000" required>
+          </label>
+          <label>Ubicación
+            <input type="text" name="ubicacion" maxlength="255" placeholder="Polanco, Ciudad de México" required>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Requisitos</legend>
+          <p class="campo-completo">Marca las habilidades y tecnologías indispensables. Con ellas se calcula la afinidad de cada estudiante.</p>
+          <fieldset>
+            <legend>Habilidades</legend>
+            <label><input type="checkbox" name="habilidades[]" value="1">Pensamiento lógico-matemático</label>
+            <label><input type="checkbox" name="habilidades[]" value="2">Resolución de problemas técnicos</label>
+            <label><input type="checkbox" name="habilidades[]" value="3">Análisis y modelado de datos</label>
+            <label><input type="checkbox" name="habilidades[]" value="4">Diseño de algoritmos</label>
+            <label><input type="checkbox" name="habilidades[]" value="5">Desarrollo de software</label>
+            <label><input type="checkbox" name="habilidades[]" value="7">Análisis y diseño de sistemas</label>
+            <label><input type="checkbox" name="habilidades[]" value="12">Seguridad informática</label>
+            <label><input type="checkbox" name="habilidades[]" value="25">Comunicación oral y escrita</label>
+          </fieldset>
+          <fieldset>
+            <legend>Tecnologías</legend>
+            <label><input type="checkbox" name="tecnologias[]" value="1">Python</label>
+            <label><input type="checkbox" name="tecnologias[]" value="3">JavaScript</label>
+            <label><input type="checkbox" name="tecnologias[]" value="4">TypeScript</label>
+            <label><input type="checkbox" name="tecnologias[]" value="11">SQL</label>
+            <label><input type="checkbox" name="tecnologias[]" value="17">PostgreSQL</label>
+            <label><input type="checkbox" name="tecnologias[]" value="25">React</label>
+            <label><input type="checkbox" name="tecnologias[]" value="28">Node.js</label>
+            <label><input type="checkbox" name="tecnologias[]" value="32">Git</label>
+            <label><input type="checkbox" name="tecnologias[]" value="34">Docker</label>
+            <label><input type="checkbox" name="tecnologias[]" value="35">Linux</label>
+          </fieldset>
+        </fieldset>
+
+        <p><a class="boton boton-secundario" href="vacantes.html">Cancelar</a><button type="button" data-abrir="confirmar">Publicar vacante</button></p>
+      </form>
+
+      <aside class="panel" aria-labelledby="titulo-consejos">
+        <h2 id="titulo-consejos">Antes de publicar</h2>
+        <ul>
+          <li><strong>Pocos requisitos, bien elegidos</strong>Entre 4 y 6 requisitos dan una afinidad más útil que una lista larga.</li>
+          <li><strong>Sueldo visible</strong>Las vacantes con sueldo claro reciben más postulaciones.</li>
+          <li><strong>Revisa los planes de estudio</strong>Consulta el perfil de egreso de cada carrera en <a href="planes.html">Planes de estudio</a>.</li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NexoTalento. Instituto Politécnico Nacional, Escuela Superior de Cómputo.</p>
+  </footer>
+
+  <dialog id="confirmar" aria-labelledby="titulo-confirmar">
+    <h2 id="titulo-confirmar">¿Publicar la vacante?</h2>
+    <p>Se mostrará de inmediato en el feed de los estudiantes elegibles. Después podrás editarla, pausarla o cerrarla desde tu panel.</p>
+    <form method="dialog">
+      <p><button class="boton boton-secundario" value="cancelar">Seguir editando</button><button type="submit" form="nueva-vacante">Publicar ahora</button></p>
+    </form>
+  </dialog>
+</body>
+</html>
